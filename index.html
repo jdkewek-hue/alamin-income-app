@@ -1,78 +1,25 @@
-
-<!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ALAMIN INCOME APP</title>
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ALAMIN INCOME APP</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f1f5f9;
-  text-align: center;
-}
-header {
-  background: #0758c9;
-  color: white;
-  padding: 35px 15px;
-}
-h1 { font-size: 27px; }
-.container {
-  padding: 20px;
-}
-.card {
-  background: white;
-  padding: 22px;
-  margin: 15px auto;
-  max-width: 400px;
-  border-radius: 15px;
-  box-shadow: 0 3px 12px #0001;
-}
-button {
-  background: #0758c9;
-  color: white;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 8px;
-  font-size: 16px;
-}
-</style>
-</head>
-<body>
-
-<header>
-  <h1>ALAMIN INCOME APP</h1>
-  <p>স্বাগতম আমাদের ইনকাম ওয়েবসাইটে</p>
-</header>
-
-<div class="container">
-
-<div class="card">
-  <h2>আমার ড্যাশবোর্ড</h2>
-  <h3>ব্যালেন্স: ৳ ০</h3>
-  <p>আপনার কাজের অগ্রগতি এখানে দেখুন।</p>
-</div>
-
-<div class="card">
-  <h2>কাজ শিখুন</h2>
-  <p>অনলাইনে কাজ শেখা শুরু করুন।</p>
-  <button onclick="alert('শীঘ্রই কাজ শেখার ব্যবস্থা যুক্ত হবে!')">
-  শুরু করুন
-  </button>
-</div>
-
-<div class="card">
-  <h2>আমাদের সম্পর্কে</h2>
-  <p>ALAMIN INCOME APP একটি অনলাইন কাজ শেখার ডেমো ওয়েবসাইট।</p>
-</div>
-
-</div>
-
-<footer>
-  <p>© 2026 ALAMIN INCOME APP</p>
-</footer>
-
-</body>
-</html>
-
+*{box-sizing:border-box}body{margin:0;background:#f2f5fa;color:#18243a;font-family:Arial,sans-serif}header{background:#0758c9;color:white;padding:25px 18px;border-radius:0 0 20px 20px}header h1{margin:0 0 8px;font-size:25px}main{max-width:720px;margin:auto;padding:16px}.notice{background:#fff2cf;border:1px solid #efd58b;padding:12px;border-radius:12px;line-height:1.5;font-size:14px;margin-bottom:14px}.card,.task,form{background:white;padding:16px;border-radius:14px;margin:12px 0;box-shadow:0 2px 10px #0000000c}.muted{color:#687386;font-size:13px}.amount{font-size:30px;font-weight:bold;color:#16834b;margin:5px 0}nav{display:flex;gap:7px;overflow:auto;margin:15px 0}nav button{border:0;border-radius:9px;padding:11px;background:#e0e8f4;font-weight:bold;white-space:nowrap}nav button.active,.primary{background:#0758c9;color:white}.panel{display:none}.panel.active{display:block}h2{font-size:20px}.task h3{margin:0 0 8px}.task p{color:#687386;font-size:14px}.reward{color:#16834b;font-weight:bold;margin-bottom:12px}button.primary{border:0;border-radius:9px;padding:11px 14px;font-weight:bold}button:disabled{opacity:.55}label{font-weight:bold;font-size:14px}input,select{display:block;width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px;margin:7px 0 14px;font-size:16px}footer{text-align:center;color:#778196;font-size:12px;padding:20px}
+</style></head><body>
+<header><h1>ALAMIN INCOME APP</h1><div>কাজ শিখুন, কাজ জমা দিন, অগ্রগতি দেখুন</div></header>
+<main>
+<div class="notice"><b>গুরুত্বপূর্ণ:</b> এটি একটি ডেমো ওয়েবসাইট। এখানে আসল টাকা আয় বা বিকাশ/নগদ পেমেন্ট হয় না। বাস্তবে চালু করতে নিরাপদ সার্ভার, কাজ যাচাই, ডেটাবেস ও অনুমোদিত পেমেন্ট ব্যবস্থা লাগবে।</div>
+<div class="card"><div class="muted">ডেমো ব্যালেন্স</div><div class="amount">৳ <span id="balance">0</span></div><div class="muted">জমা দেওয়া কাজ: <span id="count">0</span>টি</div></div>
+<nav><button class="active" data-tab="tasks">কাজ</button><button data-tab="wallet">ওয়ালেট</button><button data-tab="history">আমার জমা</button><button data-tab="help">সহায়তা</button></nav>
+<section id="tasks" class="panel active"><h2>আজকের কাজ</h2>
+<div class="task"><h3>১. ওয়েবসাইট সম্পর্কে পড়ুন</h3><p>ওয়েবসাইটের নিয়ম ও তথ্য পড়ুন।</p><div class="reward">ডেমো পুরস্কার: ৳৫</div><button class="primary" data-name="ওয়েবসাইট সম্পর্কে পড়ুন" data-reward="5">কাজ জমা দিন</button></div>
+<div class="task"><h3>২. ছোট মতামত লিখুন</h3><p>অ্যাপটি আরও ভালো করতে কী যোগ করা যায়, এক বাক্যে লিখুন।</p><div class="reward">ডেমো পুরস্কার: ৳১০</div><button class="primary" data-name="ছোট মতামত লিখুন" data-reward="10">কাজ জমা দিন</button></div>
+<div class="task"><h3>৩. নিরাপত্তা নির্দেশনা পড়ুন</h3><p>কাউকে পাসওয়ার্ড, OTP বা বিকাশ PIN দেবেন না।</p><div class="reward">ডেমো পুরস্কার: ৳৩</div><button class="primary" data-name="নিরাপত্তা নির্দেশনা পড়ুন" data-reward="3">কাজ জমা দিন</button></div><p id="msg"></p></section>
+<section id="wallet" class="panel"><h2>বিকাশ / নগদ</h2><div class="notice">এই ফর্মটি শুধু নমুনা। কোনো টাকা পাঠাবে না।</div><form id="cash"><label>পেমেন্ট মাধ্যম</label><select><option>bKash</option><option>Nagad</option></select><label>মোবাইল নম্বর</label><input placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" required><label>টাকার পরিমাণ</label><input id="cashamount" type="number" min="50" required><button class="primary">ডেমো অনুরোধ</button><p id="cashmsg"></p></form></section>
+<section id="history" class="panel"><h2>আমার জমা দেওয়া কাজ</h2><div class="card"><ul id="items"><li>এখনও কোনো কাজ জমা দেননি।</li></ul></div></section>
+<section id="help" class="panel"><h2>সহায়তা</h2><div class="card">এখনকার বোতামগুলো শুধু ডেমো। আসল ব্যবহারকারী অ্যাকাউন্ট, অ্যাডমিন প্যানেল, কাজ যাচাই এবং পেমেন্ট ব্যবস্থা পরে যুক্ত করতে হবে। কোনো সাইটে কাজ পেতে আগে টাকা জমা দেবেন না।</div></section>
+<footer>© ALAMIN INCOME APP</footer></main>
+<script>
+const K='alaminDemo';let s={balance:0,items:[]};try{s=JSON.parse(localStorage.getItem(K))||s}catch(e){}
+function draw(){document.getElementById('balance').textContent=s.balance;document.getElementById('count').textContent=s.items.length;let ul=document.getElementById('items');ul.innerHTML='';if(!s.items.length)ul.innerHTML='<li>এখনও কোনো কাজ জমা দেননি।</li>';s.items.forEach(x=>{let li=document.createElement('li');li.textContent=x+' — ডেমো জমা';ul.appendChild(li)});document.querySelectorAll('[data-name]').forEach(b=>{if(s.items.includes(b.dataset.name)){b.disabled=true;b.textContent='জমা হয়েছে'}})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')});
+document.querySelectorAll('[data-name]').forEach(b=>b.onclick=()=>{if(s.items.includes(b.dataset.name))return;s.items.push(b.dataset.name);s.balance+=Number(b.dataset.reward);localStorage.setItem(K,JSON.stringify(s));draw();document.getElementById('msg').textContent='ডেমো কাজ জমা হয়েছে—এটি আসল আয় নয়।'});
+document.getElementById('cash').onsubmit=e=>{e.preventDefault();document.getElementById('cashmsg').textContent='এটি শুধু ডেমো। কোনো পেমেন্ট বা টাকা তোলার অনুরোধ বাস্তবে পাঠানো হয়নি।'};draw();
+</script></body></html>
